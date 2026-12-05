@@ -25,7 +25,7 @@ calcular_promedio(valor, unidades): retorna el valor promedio por unidad y evita
 Declaración de uso de IA: Solo se uso IA en la solución de errores imprevistos que fue la libreria de utilidades.py y todo el código ha sido verificado y adaptado por mi cuenta. Adjunto los prompts
 utilizados como evidencia en la carpeta /prompts.
 
-Instrucciones para ejecutar el programa
+Instrucciones para ejecutar el programa:
 Instalar Python 3.12 o posterior.
 Guardar main.py en una carpeta.
 Abrir esa carpeta en VS Code con File → Open Folder.
