@@ -1,0 +1,8 @@
+PROMPTS UTILIZADOS (lista: mensajes 1 a 2 de 2 )
+Herramienta: Claude (Anthropic)
+
+1. Cunado quiero ejecutar el código me aparece ese problema.
+   (Se adjuntó una captura de pantalla del error en VS Code de libreria)
+
+2. Ayudame con esta libreria que me esta dando problemas y dime que hice mal al organizarla.
+   (Se adjunta una captura de pantalla del error en VS Code de la libreria) 

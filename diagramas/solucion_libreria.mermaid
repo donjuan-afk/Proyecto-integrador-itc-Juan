@@ -1,0 +1,15 @@
+flowchart TD
+    A([Ejecutar main.py]) --> B{"¿Aparece ModuleNotFoundError:<br>No module named 'utilidades'?"}
+    B -- No --> Z([El programa inicia])
+    B -- Sí --> C{¿utilidades.py está en la<br>misma carpeta que main.py?}
+    C -- No --> D[Descargar o mover utilidades.py<br>a la carpeta de main.py]
+    D --> C
+    C -- Sí --> E{¿Se llama exactamente<br>utilidades.py?}
+    E -- No --> F["Renombrar el archivo,<br>por ejemplo quitar (1)"]
+    F --> E
+    E -- Sí --> G[Abrir la carpeta en VS Code<br>y detener la ejecución anterior]
+    G --> H[/Escribir en la terminal:<br>python main.py/]
+    H --> I{¿Aparece el menú?}
+    I -- Sí --> Z
+    I -- No --> J[Revisar el mensaje de la terminal<br>y que se ejecute main.py]
+    J --> H
