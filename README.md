@@ -8,7 +8,7 @@ En un negocio pequeño, llevar el inventario a mano provoca errores en las cuent
 
 Este programa en Python permite registrar productos (clave, descripción, cantidad y precio), buscarlos, registrar entradas y salidas, y generar un reporte con el importe de cada producto, los totales y avisos de existencia baja (menos de 5 unidades) o agotada. Los datos se guardan en memoria, por lo que se pierden al cerrar el programa.
 
-Explicación de las funciones principales
+Explicación de las funciones principales:
 main(): crea la lista del inventario y repite el menú hasta salir.
 mostrar_menu(): muestra las opciones.
 registrar_producto(inventario): pide los datos y agrega el producto si la clave no existe.
