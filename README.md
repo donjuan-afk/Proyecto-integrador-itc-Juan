@@ -1,6 +1,6 @@
 # Proyecto-integrador-itc-Juan
 
-Nombres: Juan Manuel Arellano Leyva
+Nombres: Juan Manuel Arellano Leyva, Mariana Cecilia Mateo Hernández
 
 Descripción del proyecto:
 
