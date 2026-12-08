@@ -17,7 +17,7 @@ actualizar(inventario): busca el producto y suma unidades (entrada) o las resta 
 reporte(inventario): imprime una tabla con clave, descripción, cantidad, precio e importe de cada producto. Marca <- BAJO si quedan menos de 5 unidades y muestra el valor total.
 main(): crea la lista vacía inventario y repite el menú con un while hasta que el usuario elija 5 (Salir). Con if-elif llama a la función de la opción elegida.
 
-Declaración de uso de IA: Solo se uso IA en la solución de errores imprevistos que fue la libreria de utilidades.py y todo el código ha sido verificado y adaptado por mi cuenta. Adjunto los prompts
+Declaración de uso de IA: Solo se uso IA en la solución de errores imprevistos y el descarte de librerias todo el código ha sido verificado y adaptado por mi cuenta. Adjunto los prompts
 utilizados como evidencia en la carpeta /prompts.
 
 Instrucciones para ejecutar el programa
