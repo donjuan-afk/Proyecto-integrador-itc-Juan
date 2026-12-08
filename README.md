@@ -8,27 +8,27 @@ En un negocio pequeño, llevar el inventario a mano provoca errores en las cuent
 
 Este programa en Python permite registrar productos (clave, descripción, cantidad y precio), buscarlos, registrar entradas y salidas, y generar un reporte con el importe de cada producto, los totales y avisos de existencia baja (menos de 5 unidades) o agotada. Los datos se guardan en memoria, por lo que se pierden al cerrar el programa.
 
-Explicación de las funciones principales:
-main(): crea la lista del inventario y repite el menú hasta salir.
-mostrar_menu(): muestra las opciones.
-registrar_producto(inventario): pide los datos y agrega el producto si la clave no existe.
-consultar_producto(inventario): busca un producto por clave y muestra sus datos.
-actualizar_existencias(inventario): suma entradas o resta salidas sin permitir existencias negativas.
-mostrar_reporte(inventario): muestra la tabla de productos, los avisos y los totales.
-pedir_texto(mensaje): pide un texto y no acepta que quede vacío.
-pedir_entero(mensaje, minimo): pide y retorna un número entero mayor o igual que el mínimo.
-pedir_precio(mensaje): pide y retorna un precio mayor que cero.
-buscar_producto(inventario, clave): retorna el producto con esa clave, o None si no existe.
-calcular_totales(inventario): retorna el total de unidades y el valor del inventario.
-calcular_promedio(valor, unidades): retorna el valor promedio por unidad y evita dividir entre cero.
+Explicación de las funciones principales
+pedir_numero(mensaje, tipo, minimo): pide un número al usuario y lo retorna. tipo indica si se convierte con int o con float. Si el usuario escribe letras, try … except ValueError muestra un error y vuelve a preguntar. Si el número es menor que minimo, también lo vuelve a pedir.
+buscar(inventario, clave): recorre la lista con un for. Retorna el producto cuya clave coincide, o None si no existe.
+calcular_total(inventario): usa un acumulador. Suma cantidad * precio de cada producto y retorna el valor total del inventario.
+registrar(inventario): pide la clave (la pasa a mayúsculas) y revisa que no esté vacía ni repetida. Después pide descripción, cantidad y precio, y agrega el producto a la lista como [clave, descripción, cantidad, precio].
+actualizar(inventario): busca el producto y suma unidades (entrada) o las resta (salida con número negativo). No permite sacar más de lo que hay, así que la existencia nunca queda negativa.
+reporte(inventario): imprime una tabla con clave, descripción, cantidad, precio e importe de cada producto. Marca <- BAJO si quedan menos de 5 unidades y muestra el valor total.
+main(): crea la lista vacía inventario y repite el menú con un while hasta que el usuario elija 5 (Salir). Con if-elif llama a la función de la opción elegida.
 
 Declaración de uso de IA: Solo se uso IA en la solución de errores imprevistos que fue la libreria de utilidades.py y todo el código ha sido verificado y adaptado por mi cuenta. Adjunto los prompts
 utilizados como evidencia en la carpeta /prompts.
 
-Instrucciones para ejecutar el programa:
+Instrucciones para ejecutar el programa
 Instalar Python 3.12 o posterior.
-Guardar main.py en una carpeta.
+Guardar main.py en una carpeta nueva.
 Abrir esa carpeta en VS Code con File → Open Folder.
 Abrir una terminal con Terminal → New Terminal.
 Escribir python main.py (o py main.py en Windows) y presionar Enter.
-Escribir el número de la opción deseada. La opción 5 cierra el programa.
+Escribir el número de la opción y presionar Enter:
+1 Registrar un producto
+2 Actualizar existencias
+3 Ver el reporte
+4 Buscar un producto
+5 Salir
